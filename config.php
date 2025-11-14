@@ -1,7 +1,5 @@
 
 <?php
-// config.php
-
 // Configuración de la base de datos
 define('DB_HOST', 'localhost');
 define('DB_NAME', 'studio_quince'); // CAMBIA ESTO
@@ -9,7 +7,9 @@ define('DB_USER', 'root');
 define('DB_PASS', ''); // En XAMPP/WAMP por defecto está vacío
 define('DB_CHARSET', 'utf8mb4');
 
-
+define('SITE_URL', 'http://localhost'); // Cambiar por tu URL
+define('ADMIN_USER', 'Arturo Valdez');
+define('ADMIN_PASS','V4ld3z123');
 
 // Función para obtener la conexión PDO
 function getConnection() {

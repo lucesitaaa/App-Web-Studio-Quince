@@ -163,7 +163,7 @@ include 'config.php';
         <input type="password" placeholder="Contraseña" required>
         <button type="submit">Iniciar Sesión</button>
       </form>
-      <p>¿No tienes cuenta? <a href="registro.html">Regístrate aquí</a></p>
+      <p>¿No tienes cuenta? <a href="registro.php">Regístrate aquí</a></p>
     </div>
   </div>
 </body>
